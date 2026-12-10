@@ -1,0 +1,15 @@
+C:\Users\25300603\source\repos\IZ-201\1Praktick\bin\Debug\net6.0\1Praktick.exe
+C:\Users\25300603\source\repos\IZ-201\1Praktick\bin\Debug\net6.0\1Praktick.deps.json
+C:\Users\25300603\source\repos\IZ-201\1Praktick\bin\Debug\net6.0\1Praktick.runtimeconfig.json
+C:\Users\25300603\source\repos\IZ-201\1Praktick\bin\Debug\net6.0\1Praktick.dll
+C:\Users\25300603\source\repos\IZ-201\1Praktick\bin\Debug\net6.0\1Praktick.pdb
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.csproj.AssemblyReference.cache
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.AssemblyInfoInputs.cache
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.AssemblyInfo.cs
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.csproj.CoreCompileInputs.cache
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.dll
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\refint\1Praktick.dll
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.pdb
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\1Praktick.genruntimeconfig.cache
+C:\Users\25300603\source\repos\IZ-201\1Praktick\obj\Debug\net6.0\ref\1Praktick.dll
